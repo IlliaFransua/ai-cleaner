@@ -1,0 +1,13 @@
+# Runtime artifacts generated per cleanup session
+config.json
+inventory.json
+inventory_summary.md
+migration_plan.json
+executed_log.jsonl
+rollback.py
+.previews/
+
+# Python & macOS junk
+__pycache__/
+*.py[cod]
+.DS_Store
